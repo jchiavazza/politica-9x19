@@ -75,7 +75,7 @@
 
 <header>
   <h1>Política de privacidad<br>9x19 Score</h1>
-  <p class="actualizado">Última actualización: 31 de julio de 2026</p>
+  <p class="actualizado">Última actualización: 14 de agosto de 2026</p>
 </header>
 
 <p>9x19 Score es una aplicación para organizar y puntuar matches de IDPA.
@@ -142,24 +142,31 @@ dato del dispositivo es el nombre descrito acá.</p>
 almacenamiento privado de la aplicación. Al desinstalarla, esos datos se
 borran.</p>
 
-<p><strong>En la nube, solo si se usa la sincronización.</strong> La
-aplicación permite combinar un mismo torneo entre varios teléfonos. Para
-eso, y únicamente cuando se activa esa función, los datos del torneo se
-envían a <strong>Firebase Realtime Database</strong>, un servicio de
-Google LLC, mediante conexión cifrada (HTTPS). Se puede consultar la
-política de privacidad de Google en
+<p><strong>En la nube.</strong> La aplicación está pensada para que varios
+árbitros carguen el mismo torneo desde sus propios teléfonos. Para que eso
+sea posible, <strong>cada torneo se guarda también en la nube desde el
+momento en que se crea</strong>, y los cambios que se le hacen se envían a
+medida que se producen. Se usa <strong>Firebase Realtime Database</strong>,
+un servicio de Google LLC, mediante conexión cifrada (HTTPS). Se puede
+consultar la política de privacidad de Google en
 <a href="https://policies.google.com/privacy">policies.google.com/privacy</a>.</p>
+
+<p>Esto ocurre siempre que el teléfono tenga conexión, sin que haya que
+activar nada. Si no hay conexión, la aplicación funciona igual y los datos
+viajan cuando vuelve.</p>
 
 <div class="destacado">
   <p>Cada torneo en la nube se identifica con un código único.
-  <strong>Quien tenga ese código puede acceder a los datos de ese
-  torneo</strong>, ya que es el mecanismo con el que los teléfonos se
-  sincronizan entre sí. Por eso el código debe tratarse como información
-  reservada y compartirse solo con las personas autorizadas a cargar
-  puntajes.</p>
+  <strong>Solo quien tenga ese código puede acceder a los datos de ese
+  torneo</strong>: no es posible consultar la lista de torneos guardados ni
+  acceder a ninguno sin conocer su código, que es una cadena larga generada
+  al azar. Por eso el código debe tratarse como información reservada y
+  compartirse solo con las personas autorizadas a cargar puntajes.</p>
 </div>
 
-<p>Si no se utiliza la sincronización, ningún dato sale del teléfono.</p>
+<p>La copia en la nube se borra automáticamente a los 45 días, junto con la
+del teléfono, como se explica más abajo. El organizador también puede
+borrar el torneo en cualquier momento y eso lo elimina de los dos lados.</p>
 
 <h2>Cuánto tiempo se conservan</h2>
 
